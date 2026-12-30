@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/goccy/go-json v0.12.0
-	github.com/jackc/pgx/v5 v5.14.0
+	github.com/jackc/pgx/v5 v5.14.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/viper v1.21.0
 	github.com/valyala/fasthttp v1.84.0
